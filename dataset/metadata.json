@@ -1,0 +1,24 @@
+{
+  "title": "Open Power System Data - Time series (version 2020-10-06)",
+  "source_page": "https://data.open-power-system-data.org/time_series/",
+  "download_url": "https://data.open-power-system-data.org/time_series/2020-10-06/time_series_60min_singleindex.csv",
+  "doi": "10.25832/time_series/2020-10-06",
+  "license": "Open Database License (ODbL) v1.0 pour la compilation ; les données ENTSO-E Transparency sont soumises aux conditions de l'ENTSO-E.",
+  "original_source": "ENTSO-E Transparency Platform (Actual Total Load, Germany)",
+  "series": "DE_load_actual_entsoe_transparency",
+  "renamed_columns": {
+    "utc_timestamp": "timestamp",
+    "DE_load_actual_entsoe_transparency": "load_mw"
+  },
+  "unit": "MW (puissance moyenne horaire)",
+  "frequency": "1 heure",
+  "timezone": "UTC (heure locale dérivée : Europe/Berlin)",
+  "start_utc": "2015-01-01T00:00:00+00:00",
+  "end_utc": "2020-09-30T23:00:00+00:00",
+  "n_rows": 50400,
+  "n_missing_load": 0,
+  "raw_file": "dataset/raw/time_series_60min_singleindex.csv",
+  "raw_file_bytes": 130339665,
+  "processed_file": "dataset/processed/electricity_demand.csv",
+  "generated_at": "2026-12-01T18:23:50+00:00"
+}

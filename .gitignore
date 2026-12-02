@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+dataset/raw/
+*.part
+artifacts/models/

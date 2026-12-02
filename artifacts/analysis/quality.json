@@ -1,0 +1,55 @@
+{
+  "n_observations": 50400,
+  "start": "2015-01-01T00:00:00+00:00",
+  "end": "2020-09-30T23:00:00+00:00",
+  "frequency": "1h",
+  "unit": "MW",
+  "raw_missing_values": 0,
+  "n_raw_rows": 50400,
+  "n_duplicates": 0,
+  "n_irregular_intervals": 0,
+  "n_missing_timestamps": 0,
+  "n_missing_values": 0,
+  "n_data_errors": 0,
+  "n_imputed": 0,
+  "extreme_values_iqr": {
+    "rule": "Q1 - 1,5·IQR / Q3 + 1,5·IQR (diagnostic uniquement, rien n'est supprimé)",
+    "n_high": 0,
+    "n_low": 0
+  },
+  "descriptive_statistics": {
+    "mean": 55492.4685515873,
+    "std": 10015.431041613117,
+    "min": 31307.0,
+    "q25": 47106.0,
+    "median": 55092.0,
+    "q75": 64309.25,
+    "max": 77549.0,
+    "min_timestamp": "2016-09-18T01:00:00+00:00",
+    "max_timestamp": "2017-12-13T16:00:00+00:00"
+  },
+  "splits": {
+    "train": {
+      "start": "2015-01-01T00:00:00+00:00",
+      "end": "2019-01-09T23:00:00+00:00",
+      "n_obs": 35280
+    },
+    "validation": {
+      "start": "2019-01-10T00:00:00+00:00",
+      "end": "2019-11-20T23:00:00+00:00",
+      "n_obs": 7560
+    },
+    "test": {
+      "start": "2019-11-21T00:00:00+00:00",
+      "end": "2020-09-30T23:00:00+00:00",
+      "n_obs": 7560
+    }
+  },
+  "operations": [
+    "Tri chronologique de 50400 lignes ; 0 horodatage(s) dupliqué(s) (0 lignes concernées) fusionné(s) par moyenne.",
+    "Validation de la fréquence horaire : 0 intervalle(s) irrégulier(s) ; 0 horodatage(s) manquant(s) inséré(s) dans la grille UTC complète.",
+    "0 valeur(s) manquante(s) détectée(s) après alignement horaire.",
+    "0 observation(s) identifiée(s) comme erreur de mesure (valeur implausible, capteur figé >= 6 h ou pic isolé réversible) et remplacée(s). Les pics de demande réels (élevés mais cohérents avec leurs voisins) sont conservés.",
+    "0 valeur(s) imputée(s) de manière causale (même heure la semaine précédente, sinon dernière valeur connue). Ces instants sont exclus du calcul des métriques."
+  ]
+}
